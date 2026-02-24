@@ -1,0 +1,146 @@
+.composer-page {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  height: 100%;
+}
+
+.composer-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.composer-header h2 {
+  font-size: 1.1rem;
+  color: #1e293b;
+}
+
+.composer-name-input {
+  width: 100%;
+  padding: 0.45rem 0.7rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  background: #fff;
+  color: #1e293b;
+}
+
+.composer-name-input:focus {
+  outline: 2px solid #0f3460;
+  border-color: transparent;
+}
+
+/* ── Alerts & validation ─────────────────────────────────────── */
+.composer-alert {
+  padding: 0.65rem 0.9rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+}
+
+.composer-alert--error {
+  background: #fef2f2;
+  color: #dc2626;
+  border: 1px solid #fca5a5;
+}
+
+.composer-validation {
+  padding: 0.65rem 0.9rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+}
+
+.composer-validation--valid {
+  background: #f0fdf4;
+  color: #16a34a;
+  border: 1px solid #86efac;
+}
+
+.composer-validation--warnings {
+  background: #fffbeb;
+  color: #d97706;
+  border: 1px solid #fde68a;
+}
+
+.composer-validation--blocked {
+  background: #fef2f2;
+  color: #dc2626;
+  border: 1px solid #fca5a5;
+}
+
+.composer-validation ul {
+  margin-top: 0.4rem;
+  padding-left: 1.1rem;
+}
+
+/* ── Module list ─────────────────────────────────────────────── */
+.composer-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  flex: 1;
+  overflow-y: auto;
+}
+
+/* ── Empty state ─────────────────────────────────────────────── */
+.composer-empty {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  color: #64748b;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.composer-empty-icon {
+  font-size: 2.5rem;
+}
+
+.composer-empty-hint {
+  font-size: 0.85rem;
+  color: #94a3b8;
+}
+
+/* ── Export button ───────────────────────────────────────────── */
+.btn-export {
+  width: 100%;
+  background: #0f3460;
+  color: #fff;
+  border: none;
+  border-radius: 7px;
+  padding: 0.65rem 1rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+  flex-shrink: 0;
+}
+
+.btn-export:hover:not(:disabled) {
+  background: #1a5276;
+}
+
+.btn-export:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ── Utility buttons ─────────────────────────────────────────── */
+.btn-danger-sm {
+  background: transparent;
+  border: 1px solid #fca5a5;
+  border-radius: 5px;
+  padding: 0.2rem 0.6rem;
+  font-size: 0.8rem;
+  color: #dc2626;
+  cursor: pointer;
+}
+
+.btn-danger-sm:hover {
+  background: #fef2f2;
+}
+

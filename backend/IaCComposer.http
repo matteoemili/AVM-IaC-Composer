@@ -1,0 +1,6 @@
+@IaCComposer_HostAddress = http://localhost:5118
+
+GET {{IaCComposer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
